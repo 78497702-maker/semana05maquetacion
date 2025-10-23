@@ -1,0 +1,47 @@
+/*---Estilos generales del documento---*/
+body {
+    background-color:#90EE90;/* verde claro */
+    font-family: Verdana,sans-serif;
+    text-align: center;
+  }
+
+  /*---Estilo del titulo principal---*/
+  h1 {
+    color: #006400; /* verde oscuro */
+    text-align: center;
+    font-size: 2em; /*Tamaño grande*/
+     }
+    /*---Estilo del parrafo---*/
+    p {
+        color: #333333; /* Gris oscuro */
+        width: 60%; /*Ocupando el 60% del ancho de la pagina */
+        margin:  auto; /*Centrado horizontalmente*/
+       text-align: justify; /*  alinea el texto a ambos lados*/
+        }
+    /*---Estilo de la imagemn---*/
+    img {
+        display: block;
+        margin: 20px auto;
+        border-radius: 50%; 
+      }
+      /*---Estilo del boton---*/
+        button {
+            background-color: #006400; /* verde oscuro */
+            color: #FFFFFF; /* texto blanco */
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            cursor: pointer; /* Cambia a "manito" */
+             }
+
+             /*---Efecto al pasar el mouse sobre el boton---*/
+        button:hover {
+            background-color: #228B22; /* verde bosque */
+             }  
+             button{
+                background-color: #006400;  /* verde mas claro */
+             }
+
+                button:hover{
+                    background-color: #228B22; /* verde mas claro al pasr el mouse*/
+                }
